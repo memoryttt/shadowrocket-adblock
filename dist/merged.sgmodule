@@ -1,5 +1,5 @@
 #!name=聚合去广告
-#!desc=每日自动合并+安全校验 | 源 10 | MITM 28 | 脚本 7 | 2026-12-01 08:56:55 UTC
+#!desc=每日自动合并+安全校验 | 源 10 | MITM 28 | 脚本 7 | 2026-12-02 15:36:30 UTC
 #!category=广告拦截
 #!author=memoryttt (auto-merge, security-checked)
 
@@ -674,7 +674,6 @@ DOMAIN,p2pupdate.gamedl.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,p2pupgrade.gamedl.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,p3-be-pack-sign.pglstatp-toutiao.com,REJECT,extended-matching,pre-matching
 DOMAIN,p3-lm.adkwai.com,REJECT,extended-matching,pre-matching
-DOMAIN,p3-tt.byteimg.com,REJECT,extended-matching,pre-matching
 DOMAIN,p4-be-pack-sign.pglstatp-toutiao.com,REJECT,extended-matching,pre-matching
 DOMAIN,p5-be-pack-sign.pglstatp-toutiao.com,REJECT,extended-matching,pre-matching
 DOMAIN,p6-be-pack-sign.pglstatp-toutiao.com,REJECT,extended-matching,pre-matching
