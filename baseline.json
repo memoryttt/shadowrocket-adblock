@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 15:36:30 UTC",
+  "updated": "2026-12-03 20:09:41 UTC",
   "source_hashes": {
     "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Shadowrocket.module": "ba0f3db7d99d6475757bedb46eb6ec4346c75c23011f5e14d3166a15d945245f",
     "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partQ/QQMusic.sgmodule": "16f0dadcb7c94ccc89f7975ee8a15b22bda1cbba9d10daacfeb816d000225e1c",
@@ -15,9 +15,9 @@
   "scripts": {
     "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/myBlockAds.js": "4cf62100424886068a5470daecec319e93ccd034c647d79a9daaa72bbbc341bb",
     "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jingdong/jingdong.js": "3e7cc975f8985a4d2dbdbdefc405d0e3e6c9c07bf3c5361da1ecae206b6c04a1",
-    "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.protobuf.request.js": "0f661b1605fc5c35ab591ad25afea8f2fbe1d44c040ba367e2eaca530d949623",
-    "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.json.js": "bf2d842b7fb9fe0a4a979abc2be1fb712a80daf1a8e5b41fcb8446c22ab1ba51",
-    "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.protobuf.response.js": "9f29882cc9bee2089bcfc738aceebaed0bc1bba4e917d6e43eebc0877bee596e",
+    "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.protobuf.request.js": "ba4d79d9ed5ceebe805092948b3d5409a2a0f99b46c51f0e92f4484452aff47f",
+    "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.json.js": "b4ebd1b9e77ad240b9b24a95d5a77b5f408607247bbe152d41ef95da076a2026",
+    "https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/dist/bilibili.protobuf.response.js": "d82925dc530d6d967ac4b5b157ea1d1a249bd3fde9bf93e05886ffb584d2583f",
     "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/didi/didiAds.js": "c4f17a8ca8b27e15b7332460c83b5ba19aeded4c21e8f31beff8cefc54425ab7",
     "https://raw.githubusercontent.com/ishowshu/qx/refs/heads/main/script/goofish.js": "d76d0a65d975a523ad4bb62c5d90dc9898a5a93ad79cf03dea01150705792b20"
   },
